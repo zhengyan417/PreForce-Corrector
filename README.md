@@ -1,4 +1,4 @@
-# DM05 · 力觉修正与强化学习
+# PreForce · 预测力觉修正器
 
 本仓库用于代码阅读、同步和协作维护。核心代码是 **PreForce 预测力觉修正器（C-v2）**和**预测式残差强化学习（TD3+BC+Anchor）**；同时保留基于 Dexmal OpenDM 的 Marvin 插栓 SFT 基线。
 
