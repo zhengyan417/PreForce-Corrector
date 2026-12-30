@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+*.pt
+*.pth
+*.npz
+*.jsonl
+*.safetensors
+outputs/
+data/
